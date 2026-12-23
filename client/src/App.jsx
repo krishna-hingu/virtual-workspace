@@ -6,6 +6,7 @@ import { ToastContainer } from './components/shared/Toast';
 import { ConfirmModal } from './components/shared/ConfirmModal';
 import { Login } from './pages/Login';
 import { Register } from './pages/Register';
+import Landing from './pages/Landing';
 import { Workspace } from './pages/Workspace';
 import { Dashboard } from './pages/Dashboard';
 import { AdminDashboard } from './pages/admin/AdminDashboard';
@@ -120,7 +121,7 @@ const AppContent = () => {
             </RoleProtectedRoute>
           }
         />
-        <Route path="/" element={<Navigate to="/login" replace />} />
+        <Route path="/" element={<Landing />} />
       </Routes>
 
       {/* Global UI Components */}
